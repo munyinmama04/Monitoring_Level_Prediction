@@ -15,7 +15,7 @@ Monitoring ketinggian air sungai secara realtime. ESP32 mengukur jarak sensor ke
 | VCC | 5V (VIN) |
 | GND | GND |
 | TRIG | GPIO 5 |
-| ECHO | GPIO 18 (gunakan pembagi tegangan 5V ke 3,3V) |
+| ECHO | GPIO 18 |
 
 ## Setup
 1. **Firebase**: buat project, aktifkan *Realtime Database* dan *Authentication → Anonymous*. Tempel isi `firebase-rules.json` di tab Rules.
